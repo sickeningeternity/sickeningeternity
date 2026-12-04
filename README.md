@@ -10,7 +10,7 @@ It's all I need.
 
 ☆ 14
 
-☆ system
+☆ system with about 24 members
 
 ☆ interests: deltarune - chonny jash - will wood - jhariah - meteorology - tornadoes? - chess - poetry - doors (roblox) - many more that i forgot
 
