@@ -13,3 +13,5 @@ It's all I need.
 ☆ system
 
 ☆ interests: deltarune - chonny jash - will wood - jhariah - meteorology - tornadoes? - chess - poetry - doors (roblox) - many more that i forgot
+
+☆ very very basic dni, just don't be weird or a jerk to any of us (sys) and you'll be fine. people of any age can interact with us as long as we're not on your dni list (ex if you have "under 16" on your dni or something)
