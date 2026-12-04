@@ -16,6 +16,6 @@ It's all I need.
 
 ☆ interests: deltarune - chonny jash - will wood - jhariah - meteorology - tornadoes? - chess - poetry - doors (roblox) - many more that i forgot
 
-☆ very very basic dni, just don't be weird or a jerk to any of us (sys) and you'll be fine. people of any age can interact with us as long as we're not on your dni list (ex if you have "under 16" on your dni or something)
+☆ very very basic dni, just don't be weird or a jerk to any of us (sys) and you'll be fine. people of any age can interact with us as long as we're not on your dni list (ex if you have "under 16" on your dni or something). adding to this please dni if you're going to bring up syscourse we don't like it
 
 ☆ highly suspecting adhd and pica, we also have misophonia and are a synesthete.
