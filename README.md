@@ -1,1 +1,15 @@
 <img width="947" height="233" alt="1000027863" src="https://github.com/user-attachments/assets/6f1b4ac8-f86d-4925-a669-3476f21dada0" />
+I'm glad I'm all I have
+
+It's all I need. 
+
+
+☆ split
+
+☆ he/she/they
+
+☆ 14
+
+☆ system
+
+☆ interests: deltarune - chonny jash - will wood - jhariah - meteorology - tornadoes? - chess - poetry - doors (roblox) - many more that i forgot
