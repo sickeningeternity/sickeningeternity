@@ -10,7 +10,7 @@ It's all I need.
 
 ☆ collectively agender, transmasc, quoiromantic, orchidsexual, berrisexual, and ambiamorous
 
-☆ system with about 24 members
+☆ system with about 25 members
 
 ☆ interests: deltarune - chonny jash - oath to stay whole - will wood - jhariah - meteorology - tornadoes? - chess - poetry - doors (roblox) - many more that i forgot
 
