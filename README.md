@@ -4,9 +4,7 @@ I'm glad I'm all I have
 It's all I need. 
 
 
-☆ conan/split
-
-☆ he/they
+☆ conan/split, he/they. please only use these when you don't know who is fronting
 
 ☆ 14
 
