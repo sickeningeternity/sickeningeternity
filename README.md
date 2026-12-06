@@ -6,11 +6,11 @@ It's all I need.
 
 ☆ conan/split
 
-☆ he/she/they
+☆ he/they
 
 ☆ 14
 
-☆ collectively agender, transmasc?, quoiromantic, orchidsexual, berrisexual, and ambiamorous
+☆ collectively agender, transmasc, quoiromantic, orchidsexual, berrisexual, and ambiamorous
 
 ☆ system with about 24 members
 
