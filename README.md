@@ -2,3 +2,5 @@
 conan/split   ☆    he/they
 
 14   🔆   system of 26 headmates
+
+syscourse dni!!
