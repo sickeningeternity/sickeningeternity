@@ -3,4 +3,4 @@ conan/split   ☆    he/they
 
 14   🔆   system of 26 headmates
 
-syscourse dni!!
+syscourse dni!! we block freely!! don't be a jerk and you're fine!! 
