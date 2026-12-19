@@ -5,4 +5,4 @@ conan/split   ☆    he/they/ask
 
 syscourse dni!! we block freely!! don't be a jerk and you're fine!! 
 
-jashshipper, block if uncomfy just PLEASE don't harass us for it
+jashshipper, if uncomfy tell us about it and we'll try not to mention it. or block us (we really don't mind). just PLEASE don't harass us for it
