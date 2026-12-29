@@ -6,3 +6,5 @@
 — syscourse dni!! we block freely!! don't be a jerk and you're fine!! 
 
 — jashshipper, if uncomfy tell us about it and we'll try not to mention it around you. or block us (we really don't mind). just PLEASE don't harass us for it
+
+— see strawpage for more info
